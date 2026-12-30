@@ -402,19 +402,19 @@ function App() {
       <div className="overflow-hidden rounded-2xl border border-white/10 bg-[#17172a] transition hover:-translate-y-2 hover:border-purple-500/60">
         <div className="flex h-48 items-center justify-center bg-gradient-to-br from-indigo-900 to-purple-950">
           
-<div className="h-48 overflow-hidden">
-  <video
-    className="h-full w-full object-cover"
-    controls
-    playsInline
-    preload="metadata"
-  >
-    <source
-      src="/student-management-demo.mp4"
-      type="video/mp4"
-    />
-  </video>
-</div>
+
+    {/* Student Management Demo Video */}
+    <div className="h-48 overflow-hidden rounded-t-2xl bg-black">
+         <iframe
+             className="h-full w-full"
+             src="https://www.youtube.com/embed/mxcSbL7_c0A"
+             title="Student Management System Demo"
+             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+             referrerPolicy="strict-origin-when-cross-origin"
+             allowFullScreen
+          />
+    </div>
+
 
         </div>
         <div className="p-7">
